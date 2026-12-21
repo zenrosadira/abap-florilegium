@@ -189,6 +189,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 |  [abap-metrics-provider](https://github.com/abap-observability-tools/abap-metrics-provider) | Let's you use predefined or custom metrics to monitor your abap stack with a monitoring tool of your choice | `performance`
 |  [upDOWNci](https://github.com/larshp/upDOWNci) | Upload and download SAP Code Inspector variants in XML format - ABAP | `inspector`
 |  [ypinc](https://github.com/ypinc/ypinc) | ABAP perfomance primitives | `performance`
+|  [hcmguard](https://hcmguard.com) | Free checks for SAP HCM / HR ABAP: PA writes without BAPI_EMPLOYEE_ENQUEUE, infotype reads without authorization, payroll cluster access and more. CLI, VS Code, Eclipse ADT, GitHub Action and a Code Inspector / ATC check | `inspector`, `linter`
 
 <a name="api" />
 
