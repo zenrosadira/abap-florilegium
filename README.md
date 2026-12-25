@@ -24,6 +24,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 - [Samples & Learning](#sam)
 - [Games & Experiments](#game)
 - [Documentation & Informations](#doc)
+|  [sap-clean-core-action](https://github.com/enwecklerpro/sap-clean-core-action)   | Free GitHub Action scanning ABAP / abapGit repos against the official SAP Cloudification Repository (Clean Core score, Cloud successors, dynamic call warnings)   | `clean-core`, `ci`, `linter`
 
 <a name="docproc" />
 
